@@ -1,0 +1,156 @@
+.education {
+  padding: 6rem 2rem;
+  background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
+}
+
+.education-card {
+  max-width: 700px;
+  margin: 0 auto;
+  background: rgba(30, 41, 59, 0.5);
+  border: 1px solid rgba(139, 92, 246, 0.2);
+  border-radius: 24px;
+  padding: 3rem;
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.education-card:hover {
+  border-color: #06b6d4;
+  box-shadow: 0 20px 60px rgba(6, 182, 212, 0.15);
+}
+
+.education-icon {
+  font-size: 4rem;
+  color: #06b6d4;
+  flex-shrink: 0;
+}
+
+.education-content h3 {
+  color: #fff;
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.education-content h4 {
+  color: #8b5cf6;
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.education-details {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+.detail-item svg {
+  color: #06b6d4;
+}
+
+.cgpa-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: linear-gradient(135deg, #06b6d4, #8b5cf6);
+  padding: 0.75rem 1.5rem;
+  border-radius: 50px;
+}
+
+.cgpa-label {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.cgpa-value {
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .education {
+    padding: 4rem 1.25rem;
+  }
+
+  .education-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 2rem;
+    gap: 1.5rem;
+  }
+
+  .education-details {
+    justify-content: center;
+  }
+
+  .education-icon {
+    font-size: 3rem;
+  }
+
+  .education-content h3 {
+    font-size: 1.2rem;
+  }
+
+  .education-content h4 {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .education {
+    padding: 3rem 1rem;
+  }
+
+  .education-card {
+    padding: 1.5rem;
+    gap: 1rem;
+  }
+
+  .education-icon {
+    font-size: 2.5rem;
+  }
+
+  .education-content h3 {
+    font-size: 1.05rem;
+  }
+
+  .education-content h4 {
+    font-size: 0.85rem;
+  }
+
+  .education-details {
+    flex-direction: column;
+    gap: 0.75rem;
+    align-items: center;
+  }
+
+  .detail-item {
+    font-size: 0.8rem;
+  }
+
+  .cgpa-badge {
+    padding: 0.6rem 1.2rem;
+    gap: 0.5rem;
+  }
+
+  .cgpa-label {
+    font-size: 0.75rem;
+  }
+
+  .cgpa-value {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,237 @@
+.experience {
+  padding: 6rem 2rem;
+  background: #0f172a;
+}
+
+.exp-timeline {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.exp-card {
+  display: flex;
+  gap: 1.5rem;
+  position: relative;
+}
+
+/* Left vertical line + dot */
+.exp-line {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+  width: 24px;
+  position: relative;
+}
+
+.exp-dot {
+  width: 16px;
+  height: 16px;
+  min-height: 16px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #06b6d4, #8b5cf6);
+  border: 3px solid #0f172a;
+  box-shadow: 0 0 0 3px rgba(6, 182, 212, 0.3);
+  z-index: 2;
+  margin-top: 1.8rem;
+}
+
+.exp-connector {
+  width: 2px;
+  flex: 1;
+  background: linear-gradient(180deg, rgba(6, 182, 212, 0.6), rgba(139, 92, 246, 0.3));
+  margin-top: 4px;
+}
+
+/* Card body */
+.exp-body {
+  flex: 1;
+  background: rgba(30, 41, 59, 0.7);
+  border: 1px solid rgba(139, 92, 246, 0.2);
+  border-radius: 16px;
+  padding: 1.75rem;
+  margin-bottom: 2rem;
+  transition: all 0.3s ease;
+}
+
+.exp-body:hover {
+  border-color: #06b6d4;
+  box-shadow: 0 8px 32px rgba(6, 182, 212, 0.12);
+  transform: translateY(-4px);
+}
+
+/* Header row */
+.exp-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.exp-role-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.exp-icon {
+  font-size: 1.5rem;
+  color: #06b6d4;
+  flex-shrink: 0;
+}
+
+.exp-role-info h3 {
+  color: #fff;
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.exp-role-info h4 {
+  color: #8b5cf6;
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin: 0.2rem 0 0;
+}
+
+.exp-period {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #94a3b8;
+  font-size: 0.85rem;
+  white-space: nowrap;
+  background: rgba(15, 23, 42, 0.6);
+  padding: 0.4rem 0.9rem;
+  border-radius: 20px;
+  border: 1px solid rgba(139, 92, 246, 0.15);
+}
+
+.exp-period svg {
+  color: #8b5cf6;
+  font-size: 0.8rem;
+}
+
+/* Description list */
+.exp-desc {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.25rem;
+}
+
+.exp-desc li {
+  color: #cbd5e1;
+  font-size: 0.93rem;
+  line-height: 1.65;
+  padding-left: 1.3rem;
+  position: relative;
+  margin-bottom: 0.6rem;
+}
+
+.exp-desc li::before {
+  content: '▹';
+  position: absolute;
+  left: 0;
+  color: #06b6d4;
+  font-size: 1rem;
+}
+
+/* Tech tags */
+.exp-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.exp-tags span {
+  background: rgba(6, 182, 212, 0.12);
+  color: #06b6d4;
+  padding: 0.3rem 0.85rem;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  border: 1px solid rgba(6, 182, 212, 0.25);
+  transition: all 0.2s ease;
+}
+
+.exp-tags span:hover {
+  background: rgba(6, 182, 212, 0.25);
+  border-color: #06b6d4;
+}
+
+@media (max-width: 768px) {
+  .experience {
+    padding: 4rem 1.25rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .exp-card {
+    gap: 1rem;
+  }
+
+  .exp-line {
+    width: 20px;
+  }
+
+  .exp-dot {
+    width: 14px;
+    height: 14px;
+    min-height: 14px;
+  }
+
+  .exp-body {
+    padding: 1.25rem;
+  }
+
+  .exp-top {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .exp-role-info h3 {
+    font-size: 1rem;
+  }
+
+  .exp-role-info h4 {
+    font-size: 0.85rem;
+  }
+
+  .exp-desc li {
+    font-size: 0.85rem;
+  }
+
+  .exp-period {
+    font-size: 0.78rem;
+    padding: 0.3rem 0.7rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .exp-card {
+    gap: 0.75rem;
+  }
+
+  .exp-line {
+    width: 16px;
+  }
+
+  .exp-body {
+    padding: 1rem;
+  }
+
+  .exp-icon {
+    font-size: 1.2rem;
+  }
+
+  .exp-tags span {
+    font-size: 0.7rem;
+    padding: 0.2rem 0.6rem;
+  }
+}
